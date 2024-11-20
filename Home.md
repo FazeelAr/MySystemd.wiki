@@ -94,6 +94,6 @@ Make sure to follow the coding guidelines and write tests for new features.
 
 ## License
 
-**My Project** is licensed under the [MIT License](LICENSE).
+**My Project** is licensed under the [GPL-2.0 License](LICENSE).
 
 ---
